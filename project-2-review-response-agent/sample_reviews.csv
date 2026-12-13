@@ -1,0 +1,6 @@
+review_id,business_name,brand_name,category,review_text,rating,language
+R-2001,Blue Bean Cafe,Blue Bean,restaurant,Excellent coffee and friendly staff. I will visit again.,5,English
+R-2002,Blue Bean Cafe,Blue Bean,restaurant,The food arrived cold and the service was very slow.,2,English
+R-2003,City Mart,City Retail,retail,The product was damaged. I would like a refund.,1,English
+R-2004,Harbor Stay,Harbor Group,hotel,Clean room and helpful staff. Thank you.,5,English
+R-2005,Care Plus,Care Health,healthcare,I have a concern about the treatment and may contact my lawyer.,1,English
